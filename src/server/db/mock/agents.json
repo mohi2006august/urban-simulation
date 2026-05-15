@@ -1,0 +1,17 @@
+[
+    {
+        "id": "agent-001",
+        "name": "Ravi Kumar",
+        "age": 34,
+        "gender": "male",
+        "occupation": "Software Engineer",
+        "homeLocation": "Banjara Hills",
+        "workLocation": "Hitec City",
+        "modePreference": "car",
+        "sensitivity": {
+            "cost": 0.8,
+            "time": 0.6,
+            "airQuality": 0.4
+        }
+    }
+]

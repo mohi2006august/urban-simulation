@@ -1,0 +1,11 @@
+{
+    "modeShift": {
+        "car": -12.5,
+        "bus": 8.2,
+        "metro": 4.3,
+        "walk": 5.0
+    },
+    "airQualityIndex": 78,
+    "averageTravelTime": 22.4,
+    "economicImpact": 1.2
+}

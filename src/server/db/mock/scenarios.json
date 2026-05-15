@@ -1,0 +1,90 @@
+[
+    {
+        "id": "scenario-001",
+        "name": "Tank Bund Pedestrian Promenade",
+        "description": "Closing Tank Bund Road for vehicles to create a massive pedestrian festival zone.",
+        "createdAt": "2024-01-15T09:00:00.000Z",
+        "updatedAt": "2024-01-15T09:00:00.000Z",
+        "status": "active",
+        "metrics": {
+            "trafficEfficiency": 62,
+            "pedestrianFlow": 96,
+            "airQualityIndex": 42,
+            "economicImpact": 8.5,
+            "citizenSatisfaction": 92
+        },
+        "actions": [
+            {
+                "type": "road-closure",
+                "targetId": "Tank Bund Rd",
+                "payload": { "from": "10:00", "to": "22:00" }
+            }
+        ]
+    },
+    {
+        "id": "scenario-002",
+        "name": "HITEC City Smart Corridor",
+        "description": "AI-optimized signal timing and dedicated EV-only lanes in the IT corridor.",
+        "createdAt": "2024-02-10T11:30:00.000Z",
+        "updatedAt": "2024-02-10T11:30:00.000Z",
+        "status": "simulating",
+        "metrics": {
+            "trafficEfficiency": 88,
+            "pedestrianFlow": 45,
+            "airQualityIndex": 62,
+            "economicImpact": 12.2,
+            "citizenSatisfaction": 78
+        },
+        "actions": [
+            {
+                "type": "lane-reconfiguration",
+                "targetId": "Hitech City Main Rd",
+                "payload": { "type": "EV-dedicated", "count": 2 }
+            }
+        ]
+    },
+    {
+        "id": "scenario-003",
+        "name": "Charminar Heritage Walkway",
+        "description": "Strict 0-emission zone around Charminar with electric buggy shuttle service.",
+        "createdAt": "2024-03-05T14:45:00.000Z",
+        "updatedAt": "2024-03-05T14:45:00.000Z",
+        "status": "active",
+        "metrics": {
+            "trafficEfficiency": 45,
+            "pedestrianFlow": 142,
+            "airQualityIndex": 28,
+            "economicImpact": 5.4,
+            "citizenSatisfaction": 95
+        },
+        "actions": [
+            {
+                "type": "zonal-restriction",
+                "targetId": "Old City Core",
+                "payload": { "restriction": "zero-emission-only" }
+            }
+        ]
+    },
+    {
+        "id": "scenario-004",
+        "name": "Gachibowli Metro Expansion",
+        "description": "Proposed Metro Phase 2 extension simulated with agent-based commute shifting.",
+        "createdAt": "2024-04-12T10:00:00.000Z",
+        "updatedAt": "2024-04-12T10:00:00.000Z",
+        "status": "completed",
+        "metrics": {
+            "trafficEfficiency": 82,
+            "pedestrianFlow": 68,
+            "airQualityIndex": 54,
+            "economicImpact": 18.2,
+            "citizenSatisfaction": 84
+        },
+        "actions": [
+            {
+                "type": "infrastructure-addition",
+                "targetId": "Blue Line Extension",
+                "payload": { "stations": 5, "ridership_capacity": 50000 }
+            }
+        ]
+    }
+]

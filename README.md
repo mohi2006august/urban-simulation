@@ -1,4 +1,19 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Urban Simulator: Hyderabad Agentic What-If Impact Simulator
+
+Urban Simulator is a production-grade SaaS platform built to support real-world urban planning workflows in Hyderabad, Telangana. It uses an agent-based approach to simulate the real-world impact of various infrastructure changes before they are implemented.
+
+## Key Features
+
+- **Dashboard & Map Visualizations**: Interactive top-level overview highlighting key performance indicators (KPIs) and data flows across the city of Hyderabad.
+- **Scenario Builder**: Construct "What-If" scenarios (e.g., adding a new metro line, shifting a commercial zone, traffic detours).
+- **Agent Personas Module**: Manage demographic "Agents" (like students, daily commuters, local business owners) whose behaviors change based on the scenarios you set. 
+- **Simulation Engine**: Run your scenarios to calculate predicted impacts on congestion, air quality, local economic output, and commuting satisfaction.
+- **Analytics & Compare**: Dive deep into chart-based analytics and view side-by-side comparisons of multiple scenarios to make highly informed policy decisions.
+- **History & Export Activity**: Keep track of previous assumptions/runs, log history, and download/report data for external presentation.
+- **Google OAuth Supported**: Secure, user-friendly authentication matching the expected tier of modern SaaS.
+
+## Tech Stack
+Built with **Next.js 16, React 19, Tailwind CSS v4, Framer Motion** for beautiful micro-animations, **Recharts** for analytics, and **Zustand** for state management.
 
 ## Getting Started
 
@@ -6,31 +21,6 @@ First, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
